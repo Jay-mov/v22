@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <link rel="stylesheet" href="main.css">
+        <title>Valentines</title>
+    </head>
+    <body>
+        <div class="card">
+            <h1>Happy Valentine's</h1>
+            <p>Will you be my Valentine's?</p>
+
+            <div class="card-buttons" style="margin-top:1.25rem; display:flex; gap:0.75rem; justify-content:center;">
+                <audio id="audioPlayer" loop>
+                    <source src="musc/RATHER BE - GIVĒON.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+                <button onclick="playAudio()" class="card-button" style="background-color:#ff6b6b;">Yes</button>
+                <button id="noButton" onclick="changeToYes()" class="card-button" style="background-color:#6b6bff;">No</button>
+            </div>
+        </div>
+
+        <script>
+            function playAudio() {
+                var audio = document.getElementById('audioPlayer');
+                audio.play();
+            }
+
+            function changeToYes() {
+                var noButton = document.getElementById('noButton');
+                noButton.textContent = 'Yes';
+                noButton.style.backgroundColor = '#ff6b6b';
+                playAudio();
+            }
+        </script>
+
+    </body>
+</html>
